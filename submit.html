@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Submit Your Story | Stalk Karna</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Stalk Karna</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="stories.html">Stories</a>
+      <a href="Awareness.html">Awareness</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+
+  <!-- Submit Form -->
+  <section class="submit-form">
+    <h2>Share Your Story</h2>
+    <p>Your voice matters. Submit anonymously. We read every submission with care and respect.</p>
+
+    <form id="storyForm" onsubmit="return submitUserStory()">
+      <label for="age">Your Age (Optional):</label>
+      <input type="text" id="age" name="age" placeholder="Example: 20">
+
+      <label for="story">Your Story:</label>
+      <textarea id="story" name="story" placeholder="Write your story here..." required></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Stalk Karna. All rights reserved.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
